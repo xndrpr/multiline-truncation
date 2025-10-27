@@ -1,0 +1,21 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.bio {
+    width: min-content;
+    padding: 4px;
+    border: 1px solid #CCC;
+    border-radius: 4px;
+    background: #EEEEEE;
+}
+
+.prefix {
+    display: inline-block;
+    width: 40px;
+    font-weight: bold;
+    font-size: 18px;
+}

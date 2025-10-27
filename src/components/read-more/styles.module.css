@@ -1,0 +1,35 @@
+p {
+    font-family: Arial;
+    font-size: 18px;
+    font-weight: 400;
+    width: var(--max-width);
+    overflow: hidden;
+}
+
+.line {
+    line-height: var(--line-height);
+    display: inline-block;
+    width: var(--max-width);
+}
+
+.lastLine {
+    line-height: var(--line-height);
+    white-space: nowrap;
+    display: flex;
+}
+
+
+.ellipsis {
+    display: inline-block;
+    width: 15px;
+    line-height: var(--line-height);
+}
+
+.readMoreButton {
+    line-height: var(--line-height);
+    display: inline-block;
+    white-space: nowrap;
+    text-decoration: underline;
+    cursor: pointer;
+    width: var(--button-width);
+}
